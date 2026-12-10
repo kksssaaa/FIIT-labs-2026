@@ -2,6 +2,7 @@
 #include <math.h>
 #include <stdlib.h>
 
+
 double my_sin(double x, double eps, int Nmax, int *count){
     double tek_sl = x; double sum = x;
     int numb = 1; int st = 1;
